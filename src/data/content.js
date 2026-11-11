@@ -111,7 +111,7 @@ contributing to open source.`,
 
   contact: {
     email: 'axm8832@miami.edu',
-    github: 'https://github.com/tech-greek',
+    github: 'https://github.com/ameymalhotra',
     linkedin: 'https://www.linkedin.com/in/amey-malhotra/',
     formEndpoint: null, // e.g. 'https://formspree.io/f/YOUR_FORM_ID' or null to hide form
     tagline: "Let's get in touch and build together.",
